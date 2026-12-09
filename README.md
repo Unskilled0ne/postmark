@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `postmark` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # postmark
 
 **Email headers built through an API that refuses CRLF — header injection proven blocked both ways in CI.**
